@@ -484,3 +484,170 @@ git commit -m "Update README"
 ## Repository
 
 Repository name: `Task-manager-`
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #243247;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 32px auto;
+    padding: 0 16px;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 24px;
+}
+
+h2 {
+    font-size: 20px;
+    margin: 0 0 20px;
+}
+
+.panel {
+    background: white;
+    padding: 24px;
+    border: 1px solid #dce3eb;
+    border-radius: 8px;
+    margin-bottom: 24px;
+}
+
+.fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+input, select, textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 7px;
+    border: 1px solid #b9c4d0;
+    border-radius: 5px;
+    font: inherit;
+    font-weight: normal;
+    background: white;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background: #2459a6;
+    color: white;
+    border: 0;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font: inherit;
+}
+
+button:hover {
+    filter: brightness(0.9);
+}
+
+.heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.heading p {
+    margin: 0 0 16px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th, td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #e0e5eb;
+    overflow-wrap: anywhere;
+}
+
+th {
+    background: #edf2f7;
+    white-space: nowrap;
+}
+
+.status {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 5px;
+    white-space: nowrap;
+}
+
+.pending {
+    background: #fff0c2;
+    color: #795000;
+}
+
+.in-progress {
+    background: #dbeafe;
+    color: #174a91;
+}
+
+.completed {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.delete-btn {
+    background: #b83232;
+    padding: 7px 12px;
+    font-size: 13px;
+}
+
+#error {
+    color: #b83232;
+    font-size: 14px;
+}
+
+.empty {
+    text-align: center;
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    .fields {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .panel {
+        padding: 16px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
+
